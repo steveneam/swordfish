@@ -41,7 +41,7 @@ services:
     # no ports: reachable only from the internal socket network
 
   traefik:
-    image: traefik:v3.6.7@sha256:a9890c898f379c1905ee5b28342f6b408dc863f08db2dab20e46c267d1ff463a
+    image: traefik:v3.8.3@sha256:06107e29a84b949f5c194b49407c5d09370ebc7e43d4fb1ae2b4652231cf7fb7
     container_name: swordfish-traefik
     restart: always
     depends_on:
